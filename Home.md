@@ -5,4 +5,4 @@ This is just **what you need**.
 
 ### Oli Tutorials
 
-- [Get started!]() - *Configuration, addons and your first page*
+- [Get started!](https://github.com/OliFramework/Oli/wiki/Get-started) - *Configuration, addons and your first page*
