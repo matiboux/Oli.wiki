@@ -1,5 +1,3 @@
-# Oli Tutorials: Get started
-
 *Page edited for Oli Beta 1.7.0*
 
 Once you have downloaded Oli and extrated it on your web server, you have to configure it.
