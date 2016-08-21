@@ -1,3 +1,5 @@
+# Welcome to the Oli Wiki
+
 **Need help** to install or use Oli?
 This is just **what you need**.
 
