@@ -2,7 +2,8 @@ Everything made by the community that is worth a look
 
 ### Addons
 
-*No addons yet*
+- (**not available yet**) "Upload Manager" addon - by Matiboux
+- (**not available yet**) "Gravatar" addon - by Matiboux
 
 ### Websites
 
