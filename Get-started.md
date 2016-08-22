@@ -5,12 +5,21 @@
 Once you have downloaded Oli and extrated it on your web server, you have to configure it.
 Here, I will help you to understand what's in the **config.json** file and show you how to create a basic web page.
 
-### .htaccess configuration
+### (Apache server) .htaccess configuration
 
-You must verify that `ErrorDocument` is correctly set up.
-If your Oli website is hosted on `http://yourdomain.com/` or any sub domain, set it as `ErrorDocument 404 /index.php`.
-Else if your Oli website is hosted on `http://yourdomain.com/something/` or any sub domain, set it as `ErrorDocument 404 /something/index.php`.
+You must verify that `ErrorDocument` rules is correctly set up.
 
+If your Oli website is hosted on `http://yourdomain.com/` or any sub domain, it would be something like:
+```
+ErrorDocument 404 /index.php
+ErrorDocument 403 /index.php
+```
+
+If your Oli website is hosted on `http://yourdomain.com/something/` or any sub domain, it would be something like:
+```
+ErrorDocument 404 /something/index.php
+ErrorDocument 403 /something/index.php
+```
 
 ### Oli configuration
 
