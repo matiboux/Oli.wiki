@@ -21,7 +21,10 @@ The Oli parameter contains all configuration of Oli. Change the values to whatev
 - **`settings_tables`** contains your settings tables
 	- Can be one table (e.g. `"settings"`)
 	- Can be multiple tables (in priority order, e.g. `["higher_priority", "lower_priority"]`)
-	- These table contains website `url` column, if not specified, base url will be use instead
+	- Can be a group of multiple tables (e.g. `[ [...], [...] ]`) (**Multiple website management**: since Oli Beta 1.7.1)
+		- These tables should contains the website theme path into the `theme_path` column
+		- These tables should contains the website media path into the `media_path` column
+	- All these tables should contains the website base url into the `url` column. If not, HTTP host url will be use instead.
 - **`post_vars_cookie`** contains informations for post vars cookie creation
 	- cookie `name`, `domain`, `secure` parameter and `http_only` parameter
 - **`default_content_type`** contains default content type (default: `"HTML"`)
