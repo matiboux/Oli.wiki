@@ -30,18 +30,21 @@ The Oli parameter contains all configuration of Oli. Change the values to whatev
 - **`settings_tables`** contains your settings tables
 	- Can be one table (e.g. `"settings"`)
 	- Can be multiple tables (in priority order, e.g. `["higher_priority", "lower_priority"]`)
-	- Can be a group of multiple tables (e.g. `[ [...], [...] ]`) (**Multiple website management**: since Oli Beta 1.7.1)
+	- Can be a group of multiple tables (e.g. `[ [...], [...] ]`) (**since Beta 1.7.1**: multiple website management)
 		- These tables should contains the website theme path into the `theme_path` column
 		- These tables should contains the website media path into the `media_path` column
 	- All these tables should contains the website base url into the `url` column. If not, HTTP host url will be use instead.
 - **`post_vars_cookie`** contains informations for post vars cookie creation
-	- cookie `name`, `domain`, `secure` parameter and `http_only` parameter
+	- cookie `name`, `domain`, `secure` and `http_only` parameter
 - **`default_content_type`** contains default content type (default: `"HTML"`)
 - **`default_charset`** contains default content type (default: `"HTML"`)
 - **`cdn_url`** contains cdn url (for cdn html file load functions)
 - **`default_user_language`** contains default content type (default: `"en"`)
 - **`translations_table`** contains translations table name (for translations functions)
 - **`time_zone`** contains default content type (default: `"HTML"`)
+- **`encryption_key`** contains informations for post vars cookie creation
+	- key `length` parameter
+
 - **`login_management`** allows or not login management (default: `"false"`)
 - **`accounts_tables`**:
 	- main `accounts` table which contains all accounts
@@ -59,7 +62,7 @@ The Oli parameter contains all configuration of Oli. Change the values to whatev
 	- `salt` sets hash salt (it is *recommended to leave this empty*)
 	- `cost` sets hash cost (default: `10`)
 - **`auth_key_cookie`** contains informations for auth key cookie creation
-	- cookie `name`, `domain`, `secure` parameter and `http_only` parameter
+	- cookie `name`, `domain`, `secure` and `http_only` parameter
 
 These parameters are optional, the framework should work without them, but it will surely disable a few functionalities.
 Want to use Oli functions as values? A build-in decoder is available through the config file, here's all the syntaxes supported:
