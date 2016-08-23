@@ -45,6 +45,8 @@ The Oli parameter contains all configuration of Oli. Change the values to whatev
 - **`encryption_key`** contains informations for post vars cookie creation
 	- key `length` parameter
 
+***
+
 - **`login_management`** allows or not login management (default: `"false"`)
 - **`accounts_tables`**:
 	- main `accounts` table which contains all accounts
