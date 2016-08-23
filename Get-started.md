@@ -43,7 +43,7 @@ The Oli parameter contains all configuration of Oli. Change the values to whatev
 - **`translations_table`** contains translations table name (for translations functions)
 - **`time_zone`** contains default content type (default: `"HTML"`)
 - **`encryption_key`** contains informations for post vars cookie creation
-	- key `length` parameter (default: 1024)
+	- key `length` parameter (default: `1024`)
 
 ***
 
