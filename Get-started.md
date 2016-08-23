@@ -67,7 +67,10 @@ The Oli parameter contains all configuration of Oli. Change the values to whatev
 	- cookie `name`, `domain`, `secure` and `http_only` parameter
 
 These parameters are optional, the framework should work without them, but it will surely disable a few functionalities.
-Want to use Oli functions as values? A build-in decoder is available through the config file, here's all the syntaxes supported:
+
+***
+
+Want to use **Oli functions as values**? A build-in decoder is available in the config file, here's all the syntaxes supported:
 
 - **`Setting:{$setting}`** for `$_Oli->getSetting($setting)`
 - **`UrlParam:{$param}`** for `$_Oli->getUrlParam($param)`
