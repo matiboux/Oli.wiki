@@ -9,4 +9,4 @@ This is just **what you need**.
 
 ### Websites made by the community
 
-Curious to see what the community have made using this framework? [Let's check them out](https://github.com/OliFramework/Oli/wiki/Websites-created-by-the-community).
+Curious to see what the community have made using this framework? [Let's check them out](https://github.com/OliFramework/Oli/wiki/Created-by-the-community).
