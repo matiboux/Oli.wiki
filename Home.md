@@ -3,6 +3,8 @@
 **Need help** to install or use Oli?
 This is just **what you need**.
 
+[Check the Oli versionning table!](https://github.com/OliFramework/Oli/wiki/Oli-versions)
+
 ### Oli Tutorials
 
 - [Get started!](https://github.com/OliFramework/Oli/wiki/Get-started) - *Configuration, addons and your first page*
