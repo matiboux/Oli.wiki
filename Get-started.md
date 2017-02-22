@@ -1,6 +1,6 @@
 # Oli Tutorials: Get started
 
-*Edited for Oli Beta 1.7.0 and after*
+*Edited for Oli Beta 1.7.0 and above*
 
 Once you have downloaded Oli and extrated it on your web server, you have to configure it.
 Here, I will help you to understand what's in the **config.json** file and show you how to create a basic web page.
