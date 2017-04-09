@@ -1,6 +1,6 @@
 # Oli Tutorials: Get started
 
-*may be outdates*
+*may be outdated*
 
 Once you have downloaded Oli and extracted its files on your web server, you have to configure the framework.
 Here, I will help you to understand what's in the **config.json** file and show you how you can create a basic web page.
